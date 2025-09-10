@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+  <head> 
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="/Content/AssetsBS3/img/favicon.ico">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/default.css" rel="stylesheet">
+    <link href="css/course_block.css" rel="stylesheet">
+    <link href="css/course_list.css" rel="stylesheet">
+    <link href="css/learn_record.css" rel="stylesheet">
+    <title>教師研習園地-我的認證</title>
+  </head>
+  <body>
+    <nav class="navbar navbar-default navbar-top">
+      <div class="container">
+        <div class="navbar-header">
+          <button class="navbar-toggle collapsed" type="button" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="icon-bar"></span><span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+        <a class="navbar-brand " href="index.html">科技大觀園 教師研習園地</a>
+        </div>
+        <div class="navbar-collapse collapse" id="navbar" aria-expanded="false">
+          <ul class="nav navbar-nav navbar-right">
+            <li>
+              <a href="course_block.html">
+                <div class="glyphicon glyphicon-book"></div>
+                <span>選擇課程</span>
+              </a>
+            </li>       
+            <li class="dropdown">
+              <a class="dropdown-toggle" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                <span class="glyphicon glyphicon-pencil"></span>
+                <span>進行測驗</span>
+                <span class="glyphicon glyphicon-chevron-down"></span>
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="dropdownMenu1">
+                <li><a href="doing_test.html">已達學習率</a></li>
+                <li><a href="notyet_test.html">未達學習率</a></li>
+              </ul>
+            </li>
+            <li>
+              <a href="learn_recording.html">
+                <div class="glyphicon glyphicon-user"></div>
+                <span>學習紀錄</span>
+              </a>
+            </li>
+            <li>
+              <a href="#"> 
+                <div class="glyphicon glyphicon-log-out"></div>
+                <span>登出</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <header>
+      <div class="container">
+        <div class="banner_border">
+          <img class="banner_img hidden-xs" src="img/banner_edit_profile.svg">
+          <img class="banner_img visible-xs" src="img/banner_edit_profile_xs.svg">
+        </div>        
+      </div>
+    </header>
+	<section id="edit_profile">
+		<div class="container">
+			<div class="col-md-4 ">
+				<div class="edit_profile_left">	
+					<div class="img_circle_edit">
+						<img class="person_img img-responsive" src="https://i.imgur.com/aoFDtlj.jpg"/>
+					</div>
+					<div class="img_upload_btn">
+						<img class="img_upload_icon" src="img/upload.svg">
+					</div>
+				<div class="person_name">王大明</div>
+				</div>
+			</div>
+			<div class="col-md-8 edit_profile_data ">	
+				<div class="insert_profile">
+					<form class="form-horizontal">
+						<div class="form-group">
+							<label for="" class="profile_lable_text col-sm-3 control-label">帳號</label>
+								<div class="col-sm-7">
+									<p class="form-control-static">7rgds4fg2sd1fg2sd1fg</p>
+								</div>							
+						</div>				
+						<div class="form-group">
+							<label for="" class="profile_lable_text col-sm-3 control-label">E-mail</label>
+							<div class="col-sm-7">
+								<input type="" name="" id="" placeholder="" class="form-control">
+							</div>							
+						</div>
+						<div class="form-group">
+							<label for="" class="profile_lable_text col-sm-3 control-label">身分證字號</label>
+							<div class="col-sm-7">
+								<input type="" name="" id="" placeholder="觀看時數認證使用，請正確填寫" class="form-control">
+							</div>							
+						</div>
+						<div class="form-group">
+							<label for="" class="profile_lable_text col-sm-3 control-label">性別</label>
+							<div class="col-sm-7 ">
+								<select class="form-control">
+									<option>男</option>
+									<option>女</option>
+								</select>
+							</div>
+						</div>
+						<div class="form-group">
+							<label for="" class="profile_lable_text col-sm-3 control-label">身分別</label>
+							<div class="col-sm-7 ">
+								<select class="form-control">
+									<option>高中（含完全中學高中部及綜合中學高中部）</option>
+									<option>高職（含綜合高中高職部）</option>
+									<option>國中（含完全中學國中部）</option>
+									<option>國小</option>
+									<option>幼稚園</option>
+									<option>特殊教育學校</option>
+								</select>
+							</div>							
+						</div>
+          </form>
+        </div>
+        <button type="submit" class="profile_btn">送出</button>
+		  </div>
+		</div>
+	</section>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="/Scripts/AssetsBS3/ie10-viewport-bug-workaround.js"></script>
+  <script src="/Scripts/AssetsBS3/ie-emulation-modes-warning.js"></script>
+  </body>
+  <footer>
+    <div class="container">
+        <div class="col-md-12">
+          <div class="contact_title">
+            <img class="color_white" src="img/icon_envelope.svg">
+            <span>連絡我們</span>
+          </div>
+          <div class="contact_text">有任何問題，請聯絡我們系統工程師-杜先生：matt@narlabs.org.tw
+            <br>請提供姓名、教師個人帳號、服務學校、所看演講名稱，若能附上畫面截圖可幫助了解問題發生原因。
+          </div>
+          <div class="footer_hr"></div>         
+        </div>
+        <div class="col-md-4 col-xs-12" style="float: right;">
+          <ul class="footer_web">
+            <li class="footer_web_title">追蹤科技大觀園</li>
+            <li class="footer_web_icon">
+              <a target="_blank" href="https://scitechvista.nat.gov.tw/index.aspx">
+                <img src="img/icon_scitech.svg">
+              </a>
+            </li>
+            <li class="footer_web_icon">
+              <a target="_blank" href="https://www.facebook.com/scitechvista/">
+              <img src="img/icon_fb.svg">
+              </a>
+            </li>
+            <li class="footer_web_icon">
+              <a target="_blank" href="https://www.youtube.com/user/scicircus">
+              <img src="img/icon_youtube.svg">
+              </a>
+            </li>              
+          </ul>
+        </div>
+        <div class="col-md-8 col-xs-12" style="float: left;">
+          <div class="copyright">©科技大觀園-教師研習園地&nbsp;All&nbsp;rights&nbsp;reserved</div>
+        </div>       
+    </div>
+  </footer>
+</html>

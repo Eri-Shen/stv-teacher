@@ -1,0 +1,136 @@
+@charset "UTF-8";
+* {
+  font-family: 微軟正黑體;
+  position: relative;
+  -webkit-box-sizing: border-box !important;
+     -moz-box-sizing: border-box !important;
+          box-sizing: border-box !important;
+}
+
+th,thead,td{
+   vertical-align: middle !important;
+} 
+
+
+.list_table {
+  border: solid 1px #e4e4e4;
+  background-color: white;
+  margin-top: 20px;
+}
+.list_speaker {
+  cursor: pointer;
+  color: #666;
+}
+.list_speaker:hover {
+  text-decoration: underline;
+}
+
+.list_course_title {
+  color: #466C95;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+}
+.list_course_title:hover {
+  text-decoration: underline;
+}
+.list_text_middle {
+  text-align: center;
+  color: #666;
+  vertical-align: middle; 
+}
+.table-condensed>thead>tr>th{
+  color: white;
+  font-size: 18px;
+  text-align: center !important;
+}
+.course_title {
+  background-color: #7FC9BE;
+  color: white;
+  font-size: 16px;
+}
+
+.list_test, .list_comment {
+  display: inline-block;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  background-color: #4982b3;
+  border-radius: 3px;
+  border-bottom: solid 3px #4d7596;
+  text-align: center;
+  cursor: pointer;
+  padding: 2px 15px;
+  margin-right: 3px;
+  text-align: center;
+}
+.list_test:hover, .list_comment:hover {
+  background-color: #2f628c;
+}
+.list_untest{
+  color: #e6e6e6;
+  background-color: #ababab;
+  display: inline-block;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 3px;
+  border-bottom: solid 3px #ababab;
+  text-align: center;
+  padding: 2px 15px;
+  margin-right: 3px;
+  text-align: center;
+  user-select: none;
+}
+
+.list_done {
+  display: inline-block;
+  color: #2F628C;
+  border-radius: 3px;
+  text-align: center;
+  padding: 2px 15px;
+  font-size: 16px;
+  cursor: default;
+  user-select: none;
+}
+
+
+/*響應式斷點*/
+/*小中螢幕<768px*/
+
+@media (max-width: 768px) {
+  table {
+    border: 0;
+  }
+  table thead {
+    display: none;
+  }
+  table tr {
+    margin-bottom: 10px;
+    display: block;
+  }
+  table td {
+    display: block;
+  }
+  table td:before {
+    content: attr(data-th);
+    float: left;
+    color: #222;
+    width: 35%;
+    height: 21px;
+    text-align: left;
+    font-size: 16px;
+    font-weight: bold;
+  }
+  .list_course_title{
+    margin: 0px; 
+  }
+  .list_text_middle{
+    text-align: left;
+  }
+  .section_class{
+    padding: 0;
+  }
+  .course_number{
+    border-top: 5px solid #7fc9be !important;
+  }
+}

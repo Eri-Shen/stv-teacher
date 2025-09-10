@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html>
+  <head> 
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="/Content/AssetsBS3/img/favicon.ico">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/index.css" rel="stylesheet">
+    <title>科技大觀園 教師研習園地-首頁</title>
+  </head>
+  <body>
+    <div id="gotop">^</div>
+    <nav class="navbar navbar-default navbar-fixed-top navbar-top" >
+      <div class="container-fluid">
+        <div class="navbar-header">
+          <button class="navbar-toggle collapsed" type="button" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="icon-bar"></span><span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+        <a class="navbar-brand " href="#">科技大觀園 教師研習園地</a>
+        </div>
+        <div class="navbar-collapse collapse" id="navbar" aria-expanded="false">
+          <ul class="nav navbar-nav navbar-right">
+            <li>
+              <a href="course_block.html">
+                <div class="glyphicon glyphicon-book"></div>
+                <span>選擇課程</span>
+              </a>
+            </li>       
+            <li class="dropdown">
+              <a class="dropdown-toggle" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                <span class="glyphicon glyphicon-pencil"></span>
+                <span>進行測驗</span>
+                <span class="glyphicon glyphicon-chevron-down"></span>
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="dropdownMenu1">
+                <li><a href="doing_test.html">已達學習率</a></li>
+                <li><a href="notyet_test.html">未達學習率</a></li>
+              </ul>
+            </li>
+            <li>
+              <a href="learn_recording.html">
+                <div class="glyphicon glyphicon-user"></div>
+                <span>學習紀錄</span>
+              </a>
+            </li>
+            <li>
+              <a href="#"> 
+                <div class="glyphicon glyphicon-log-out"></div>
+                <span>登出</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="jumbotron">
+      <img class="jumbotron_img visible-lg" src="img/landing_page.svg">
+      <img class="jumbotron_img visible-md visible-sm" src="img/landing_page_md.svg">
+      <img class="jumbotron_img_xs visible-xs" src="img/landing_page_xs.svg" >
+      <div class="container jumbotron_content">
+        <div class="jumbotron_title color_blue">
+          <img class="title_img hidden-xs" src="img/title.svg">
+          <img class="title_img visible-xs" src="img/title-xs.svg">
+        </div>
+        <h4 class="jumbotron_subtitle">隨時隨地輕鬆學習，掌握知識自由自在</h4>
+        <button class="start_btn"onclick="location.href='course_block.html'" >開始學習</button>
+      </div>
+      <div class="jumbotron_lookdown color_yellow">﹀</div>
+    </header>
+    <!-- 公告跳出視窗 -->
+    <div class="modal fade" id="myModal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h4 class="modal-title news_title" id="myModalLabel" >公告標題</h4>
+          </div>
+          <div class="modal-body news_body"> 學習率需達到75%才可進行認證學習率需達到75%才可進行認證學習率需達到75%才可進行認證學習率需達到75%才可進行認證學習率需達到75%才可進行認證學習率需達到75%才可進行認證學習率需達到75%才可進行認證學習率需達到75%才可進行認證學習率需達到75%才可進行認證學習率需達到75%才可進行認證學習率需達到75%才可進行認證學習率需達到75%才可進行認證學習率需達到75%才可進行認證學習率需達到75%才可進行認證學習率需達到75%才可進行認證</div>
+          <div class="modal-footer">
+            <button class="btn btn-default" type="button" data-dismiss="modal">關閉</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="news">
+      <img src="img/landing_page_wave_blue.svg" class="section_border_img">
+      <div class="container">
+        <div class="col-sm-12">
+          <h1 class="section_title color_blue">公&nbsp;&nbsp;&nbsp;&nbsp;告</h1>
+          <div class="color_blue title_hr"></div>
+        </div>
+        <table class="table table-hover table-bordered li_table">
+          <thead>
+            <tr class="class_title">
+              <th class="text-middle color_white">發布日期</th>
+              <th class="text-middle color_white">標題</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th class="text-middle">2017/11/26</th>
+              <th class="li_c-title" data-toggle="modal" data-target="#myModal">科技大觀園教師研習-公告測試</th>
+            </tr>
+            <tr>
+              <th class="text-middle">2017/11/26</th>
+              <th class="li_c-title">科技大觀園教師研習-公告測試</th>
+            </tr>
+            <tr>
+              <th class="text-middle">2017/11/26</th>
+              <th class="li_c-title">科技大觀園教師研習-公告測試</th>
+            </tr>
+            <tr>
+              <th class="text-middle">2017/11/26</th>
+              <th class="li_c-title">科技大觀園教師研習-公告測試</th>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="section_intro">
+     <img src="img/landing_page_wave_gray.svg" class="section_border_img">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-12">
+            <h1 class="section_title color_blue">如何取得認證時數?</h1>
+            <div class="color_blue title_hr"></div>
+          </div>
+          <div class="col-sm-4">
+            <div class="intro_block">
+              <img class="img" src="img/s1.svg"></img>
+              <button class="intro_subtitle color_blue" onclick="location.href='course_block.html'">選擇課程</button>
+              <p class="intro_text">請任選一門課程（影片）觀看，需觀看整門課程（學習率）75%的時間才可以進行認證。</p>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="intro_block">
+              <img class="img" src="img/s2.svg"></img>
+              <button class="intro_subtitle color_blue" onclick="location.href='doing_test.html'">進行認證</button>
+              <p class="intro_text">每種課程皆可進行「100字心得撰寫」，部分課程可以進行「考試測驗」。</p>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="intro_block">
+              <img class="img" src="img/s3.svg"></img>
+              <button class="intro_subtitle color_blue" onclick="location.href='learn_recording.html'">通過測驗</button>
+              <p class="intro_text">通過認證後，系統需要24小時的時間才會將認證時數送往全國教師進修網紀錄。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="class">
+    <img src="img/landing_page_wave_white.svg" class="section_class_border_img">
+      <div class="col-sm-2" >
+        <img class="class_img hidden-xs" src="img/landing_page_girl.svg">
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-12"">
+            <h1 class="section_title color_blue">踏上學習之旅程</h1>
+            <!-- <p class="intro_text">先從選擇你感興趣的領域開始吧!</p> -->
+            <div class="color_blue title_hr"></div>
+          </div>
+            <div class="col-sm-3" style="text-align: center;" >
+              <button class="classification_border" onclick="location.href='course_block.html'">
+                <img src="img/icon_new.svg" alt=""/>
+                <span>最新上架</span>
+              </button>
+              <button class="classification_border" onclick="location.href='course_block.html'">
+                <img src="img/icon_art.svg" alt=""/>
+                <span>藝術文化</span>
+              </button>
+            </div>
+            <div class="col-sm-3" style="text-align: center;">
+              <button class="classification_border" onclick="location.href='course_block.html'">            
+                  <img src="img/icon_science.svg" alt=""/>
+                <span>自然科學</span>
+              </button>
+              <button class="classification_border" onclick="location.href='course_block.html'">
+                  <img src="img/icon_society.svg" alt=""/>
+                <span>人文社會</span>
+              </button>
+            </div>
+            <div class="col-sm-3" style="text-align: center;">
+              <button class="classification_border" onclick="location.href='course_block.html'">
+                <img src="img/icon_education.svg" alt=""/>
+                <span>教育學習</span>
+              </button>
+              <button class="classification_border" onclick="location.href='course_block.html'">
+                <img src="img/icon_business.svg" alt=""/>
+                <span>商業經濟</span>
+              </button>
+            </div>
+            <div class="col-sm-3" style="text-align: center;">
+              <button class="classification_border" onclick="location.href='course_block.html'">
+                <img src="img/icon_entertainment.svg" alt=""/>
+                <span>生活娛樂</span>
+              </button>
+              <button class="classification_border" onclick="location.href='course_block.html'">
+                <img src="img/icon_environment.svg" alt=""/>
+                <span>環境教育</span>
+              </button>
+            </div>
+        </div>
+      </div>
+    <img src="img/class_botton_img.svg" class="section_class_border_down_img">
+    </section>    
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="/Scripts/AssetsBS3/ie10-viewport-bug-workaround.js"></script>
+    <script src="/Scripts/AssetsBS3/ie-emulation-modes-warning.js"></script>
+    <script src="js/index_block.js"></script>
+  </body>
+  <footer>
+    <div class="container">
+        <div class="col-md-12">
+          <div class="contact_title">
+            <img style="vertical-align: middle;" class="color_white" src="img/icon_envelope.svg">
+            <span style="vertical-align: middle;">連絡我們</span>
+          </div>
+          <div class="contact_text">有任何問題，請聯絡我們系統工程師-杜先生 matt@narlabs.org.tw<br>請提供姓名、教師個人帳號、服務學校、所看演講名稱，若能附上畫面截圖可幫助了解問題發生原因。
+          </div>
+          <div class="footer_hr"></div>          
+        </div>
+        <div class="col-md-4 col-xs-12" style="float: right;">
+          <ul class="footer_web">
+            <li class="footer_web_title">追蹤科技大觀園</li>
+            <li class="footer_web_icon">
+              <a target="_blank" href="https://scitechvista.nat.gov.tw/index.aspx">
+                <img src="img/icon_scitech.svg">
+              </a>
+            </li>
+            <li class="footer_web_icon">
+              <a target="_blank" href="https://www.facebook.com/scitechvista/">
+              <img src="img/icon_fb.svg">
+              </a>
+            </li>
+            <li class="footer_web_icon">
+              <a target="_blank" href="https://www.youtube.com/user/scicircus">
+              <img src="img/icon_youtube.svg">
+              </a>
+            </li>              
+          </ul>
+        </div>
+        <div class="col-md-8 col-xs-12" style="float: left;">
+          <div class="copyright">©科技大觀園-教師研習園地&nbsp;All&nbsp;rights&nbsp;reserved</div>
+        </div>       
+    </div>
+  </footer>
+</html>

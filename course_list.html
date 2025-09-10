@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html>
+  <head> 
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="/Content/AssetsBS3/img/favicon.ico">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/default.css" rel="stylesheet">
+    <link href="css/course_block.css" rel="stylesheet">
+    <link href="css/course_list.css" rel="stylesheet">
+
+    <title>教師研習園地-課程選擇</title>
+  </head>
+  <body>
+    <div id="gotop">^</div>
+    <div class="modal fade" id="myModal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h4 class="modal-title" id="myModalLabel">提醒</h4>
+          </div>
+          <div class="modal-body"> 學習率需達到75%才可進行認證</div>
+          <div class="modal-footer">
+            <button class="btn btn-default" type="button" data-dismiss="modal">關閉</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <nav class="navbar navbar-default navbar-top" >
+      <div class="container">
+        <div class="navbar-header">
+          <button class="navbar-toggle collapsed" type="button" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="icon-bar"></span><span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+        <a class="navbar-brand " href="index.html">科技大觀園 教師研習園地</a>
+        </div>
+        <div class="navbar-collapse collapse" id="navbar" aria-expanded="false">
+          <ul class="nav navbar-nav navbar-right">
+            <li>
+              <a href="course_block.html">
+                <div class="glyphicon glyphicon-book"></div>
+                <span>選擇課程</span>
+              </a>
+            </li>       
+            <li class="dropdown">
+                <a class="dropdown-toggle" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                  <span class="glyphicon glyphicon-pencil"></span>
+                  <span>進行測驗</span>
+                  <span class="glyphicon glyphicon-chevron-down"></span>
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="dropdownMenu1">
+                  <li><a href="doing_test.html">已達學習率</a></li>
+                  <li><a href="notyet_test.html">未達學習率</a></li>
+                </ul>
+            </li>
+            <li>
+              <a href="learn_recording.html">
+                <div class="glyphicon glyphicon-user"></div>
+                <span>學習紀錄</span>
+              </a>
+            </li>
+            <li>
+              <a href="#"> 
+                <div class="glyphicon glyphicon-log-out"></div>
+                <span>登出</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <header>
+      <div class="container">
+        <div class="banner_border">
+          <img class="banner_img hidden-xs" src="img/banner_course.svg">
+          <img class="banner_img visible-xs" src="img/banner_course_xs.svg">
+        </div>        
+      </div>
+    </header>
+    <section id="course">
+      <div class="container">
+        <!-- 搜尋+分類+排序 -->
+        <div class="row">
+          <div class="col-md-4">
+            <div class="input-group ">
+            <input class="form-control" placeholder="輸入想要搜尋的課程" type="text">
+            <span class="input-group-btn">
+              <button class="btn glyphicon glyphicon-search" type="button"></button>
+              </span>
+            </div>
+          </div>         
+          <div class="col-md-8 col-xs-12 class_dropdown">
+            <div class="class_dropdown">
+              <botton id="dropdown_menu_classification" class="btn btn-default dropdown-toggle" href="#" data-toggle="dropdown" role="button" aria-expanded="ture">課程分類<span class="glyphicon glyphicon-chevron-down"></span></botton>
+              <ul class="dropdown-menu dropdown_menu_classification " aria-labelledby="dropdown_menu_classification">
+                <li><a href="#">所有主題</a></li>
+                <li><a href="#">自然科學</a></li>
+                <li><a href="#">人文社會</a></li>
+                <li><a href="#">藝術文化</a></li>
+                <li><a href="#">商業經濟</a></li>
+                <li><a href="#">教育學習</a></li>
+                <li><a href="#">生活娛樂</a></li>
+                <li><a href="#">環境教育</a></li>
+              </ul>
+            </div>
+            <div class="class_dropdown" style="float: right;">
+              <botton id="dropdown_menu_sort" class="sort btn btn-default dropdown-toggle" href="#" data-toggle="dropdown" role="button" aria-expanded="ture">排序<span class="glyphicon glyphicon-chevron-down"></span></botton>
+              <ul class="dropdown-menu-right dropdown-menu" aria-labelledby="dropdown_menu_sort">
+                <li><a href="#">時間長度 (長到短)</a></li>
+                <li><a href="#">時間長度 (短到長)</a></li>
+                <li><a href="#">演講日期 (新到舊)</a></li>
+                <li><a href="#">演講日期 (舊到新)</a></li>
+                <li><a href="#">觀看次數 (多到少)</a></li>
+                <li><a href="#">觀看次數 (少到多)</a></li>
+              </ul>              
+              <botton class="btn course_display glyphicon glyphicon-th-list visible-lg visible-md" onclick="location.href='course_list.html'"></botton>
+              <botton class="btn course_display glyphicon glyphicon-th visible-lg visible-md" onclick="location.href='course_block.html'"></botton>
+            </div>
+          </div>          
+        </div>
+      </div>
+    </section>
+    <section class="section_class"> 
+      <div class="container">
+        <!-- 課程 -->
+        <div class="row">
+          <div class="col-md-12">
+            <table class="table table-condensed table-hover list_table table-responsive">
+            <thead>
+                <tr class="course_title">
+                  <th>No.</th>
+                  <th class="list_text_middle">演講</th>
+                  <th class="list_text_middle">講者</th>
+                  <th class="list_text_middle">演講日期</th>
+                  <th class="list_text_middle">時間</th>
+                  <th class="list_text_middle">研習時數</th>
+                  <th class="list_text_middle">學習率</th>
+                  <th class="list_text_middle">認證方式</th>
+                </tr>
+            </thead>
+              <tbody>
+                <tr>
+                  <td data-th="No." class="course_number" class="course_number">1</td>
+                  <td data-th="演講">
+                    <a class="list_course_title" href=" ">[環境教育]蝴蝶效應？愛滋病，登革熱及氣候變遷</a>
+                  </td>
+                  <td data-th="講者" class="list_text_middle">
+                    <a class="list_speaker list_text_middle" href=" ">陳厚全</a>
+                  </td>
+                  <td data-th="演講日期" class="list_text_middle">2017/08/07</td>
+                  <td data-th="時間" class="list_text_middle">01:35:26</td>
+                  <td data-th="研習時數" class="list_text_middle">1</td>
+                  <td data-th="學習率" class="list_text_middle">56%</td>
+                  <td data-th="認證方式" class="list_text_middle"> 
+                    <div class="list_comment" data-toggle="modal" data-target="#myModal">心得</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-th="No." class="course_number">2</td>
+                  <td data-th="演講">
+                      <a class="list_course_title" href=" " >[環境教育]蝴蝶效應？愛滋病，登革熱及氣候變遷</a>
+                  </td>                    
+                  <td data-th="講者" class="list_text_middle">
+                      <a class="list_text_middle list_speaker" href=" ">陳厚全</a>
+                  </td>
+                  <td data-th="演講日期" class="list_text_middle">2017/08/07</td>
+                  <td data-th="時間" class="list_text_middle">01:35:26</td>
+                  <td data-th="研習時數" class="list_text_middle">1</td>
+                  <td data-th="學習率" class="list_text_middle">56%</td>
+                  <td data-th="認證方式" class="list_text_middle"> 
+                    <div class="list_comment" data-toggle="modal" data-target="#myModal">心得</div>
+                    <div class="list_test" data-toggle="modal" data-target="#myModal">考試</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-th="No." class="course_number">3</td>
+                  <td data-th="演講">
+                      <a class="list_course_title" href=" " >[環境教育]蝴蝶效應？愛滋病，登革熱及氣候變遷</a>
+                  </td>                    
+                  <td data-th="講者" class="list_text_middle">
+                      <a class="list_text_middle list_speaker" href=" ">陳厚全</a>
+                  </td>
+                  <td data-th="演講日期" class="list_text_middle">2017/08/07</td>
+                  <td data-th="時間" class="list_text_middle">01:35:26</td>
+                  <td data-th="研習時數" class="list_text_middle">1</td>
+                  <td data-th="學習率" class="list_text_middle">56%</td>
+                  <td data-th="認證方式" class="list_text_middle"> 
+                    <div class="list_done">已通過認證</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-th="No." class="course_number">4</td>
+                  <td data-th="演講">
+                      <a class="list_course_title" href=" " >[環境教育]蝴蝶效應？愛滋病，登革熱及氣候變遷</a>
+                  </td>                    
+                  <td data-th="講者" class="list_text_middle">
+                      <a class="list_text_middle list_speaker" href=" ">陳厚全</a>
+                  </td>
+                  <td data-th="演講日期" class="list_text_middle">2017/08/07</td>
+                  <td data-th="時間" class="list_text_middle">01:35:26</td>
+                  <td data-th="研習時數" class="list_text_middle">1</td>
+                  <td data-th="學習率" class="list_text_middle">56%</td>
+                  <td data-th="認證方式" class="list_text_middle"> 
+                    <div class="list_done">已通過認證</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-th="No." class="course_number">3</td>
+                  <td data-th="演講">
+                      <a class="list_course_title" href=" " >[環境教育]蝴蝶效應？愛滋病，登革熱及氣候變遷</a>
+                  </td>                    
+                  <td data-th="講者" class="list_text_middle">
+                      <a class="list_text_middle list_speaker" href=" ">陳厚全</a>
+                  </td>
+                  <td data-th="演講日期" class="list_text_middle">2017/08/07</td>
+                  <td data-th="時間" class="list_text_middle">01:35:26</td>
+                  <td data-th="研習時數" class="list_text_middle">1</td>
+                  <td data-th="學習率" class="list_text_middle">56%</td>
+                  <td data-th="認證方式" class="list_text_middle"> 
+                    <div class="list_done">已通過認證</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-th="No." class="course_number">3</td>
+                  <td data-th="演講">
+                      <a class="list_course_title" href=" " >[環境教育]蝴蝶效應？愛滋病，登革熱及氣候變遷</a>
+                  </td>                    
+                  <td data-th="講者" class="list_text_middle">
+                      <a class="list_text_middle list_speaker" href=" ">陳厚全</a>
+                  </td>
+                  <td data-th="演講日期" class="list_text_middle">2017/08/07</td>
+                  <td data-th="時間" class="list_text_middle">01:35:26</td>
+                  <td data-th="研習時數" class="list_text_middle">1</td>
+                  <td data-th="學習率" class="list_text_middle">56%</td>
+                  <td data-th="認證方式" class="list_text_middle"> 
+                    <div class="list_done">已通過認證</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-th="No." class="course_number">3</td>
+                  <td data-th="演講">
+                      <a class="list_course_title" href=" " >[環境教育]蝴蝶效應？愛滋病，登革熱及氣候變遷</a>
+                  </td>                    
+                  <td data-th="講者" class="list_text_middle">
+                      <a class="list_text_middle list_speaker" href=" ">陳厚全</a>
+                  </td>
+                  <td data-th="演講日期" class="list_text_middle">2017/08/07</td>
+                  <td data-th="時間" class="list_text_middle">01:35:26</td>
+                  <td data-th="研習時數" class="list_text_middle">1</td>
+                  <td data-th="學習率" class="list_text_middle">56%</td>
+                  <td data-th="認證方式" class="list_text_middle"> 
+                    <div class="list_done">已通過認證</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-th="No." class="course_number">3</td>
+                  <td data-th="演講">
+                      <a class="list_course_title" href=" " >[環境教育]蝴蝶效應？愛滋病，登革熱及氣候變遷</a>
+                  </td>                    
+                  <td data-th="講者" class="list_text_middle">
+                      <a class="list_text_middle list_speaker" href=" ">陳厚全</a>
+                  </td>
+                  <td data-th="演講日期" class="list_text_middle">2017/08/07</td>
+                  <td data-th="時間" class="list_text_middle">01:35:26</td>
+                  <td data-th="研習時數" class="list_text_middle">1</td>
+                  <td data-th="學習率" class="list_text_middle">56%</td>
+                  <td data-th="認證方式" class="list_text_middle"> 
+                    <div class="list_done">已通過認證</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-th="No." class="course_number">3</td>
+                  <td data-th="演講">
+                      <a class="list_course_title" href=" " >[環境教育]蝴蝶效應？愛滋病，登革熱及氣候變遷</a>
+                  </td>                    
+                  <td data-th="講者" class="list_text_middle">
+                      <a class="list_text_middle list_speaker" href=" ">陳厚全</a>
+                  </td>
+                  <td data-th="演講日期" class="list_text_middle">2017/08/07</td>
+                  <td data-th="時間" class="list_text_middle">01:35:26</td>
+                  <td data-th="研習時數" class="list_text_middle">1</td>
+                  <td data-th="學習率" class="list_text_middle">56%</td>
+                  <td data-th="認證方式" class="list_text_middle"> 
+                    <div class="list_done">已通過認證</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-th="No." class="course_number">3</td>
+                  <td data-th="演講">
+                      <a class="list_course_title" href=" " >[環境教育]蝴蝶效應？愛滋病，登革熱及氣候變遷</a>
+                  </td>                    
+                  <td data-th="講者" class="list_text_middle">
+                      <a class="list_text_middle list_speaker" href=" ">陳厚全</a>
+                  </td>
+                  <td data-th="演講日期" class="list_text_middle">2017/08/07</td>
+                  <td data-th="時間" class="list_text_middle">01:35:26</td>
+                  <td data-th="研習時數" class="list_text_middle">1</td>
+                  <td data-th="學習率" class="list_text_middle">56%</td>
+                  <td data-th="認證方式" class="list_text_middle"> 
+                    <div class="list_done">已通過認證</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-th="No." class="course_number">3</td>
+                  <td data-th="演講">
+                      <a class="list_course_title" href=" " >[環境教育]蝴蝶效應？愛滋病，登革熱及氣候變遷</a>
+                  </td>                    
+                  <td data-th="講者" class="list_text_middle">
+                      <a class="list_text_middle list_speaker" href=" ">陳厚全</a>
+                  </td>
+                  <td data-th="演講日期" class="list_text_middle">2017/08/07</td>
+                  <td data-th="時間" class="list_text_middle">01:35:26</td>
+                  <td data-th="研習時數" class="list_text_middle">1</td>
+                  <td data-th="學習率" class="list_text_middle">56%</td>
+                  <td data-th="認證方式" class="list_text_middle"> 
+                    <div class="list_done">已通過認證</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-th="No." class="course_number">3</td>
+                  <td data-th="演講">
+                      <a class="list_course_title" href=" " >[環境教育]蝴蝶效應？愛滋病，登革熱及氣候變遷</a>
+                  </td>                    
+                  <td data-th="講者" class="list_text_middle">
+                      <a class="list_text_middle list_speaker" href=" ">陳厚全</a>
+                  </td>
+                  <td data-th="演講日期" class="list_text_middle">2017/08/07</td>
+                  <td data-th="時間" class="list_text_middle">01:35:26</td>
+                  <td data-th="研習時數" class="list_text_middle">1</td>
+                  <td data-th="學習率" class="list_text_middle">56%</td>
+                  <td data-th="認證方式" class="list_text_middle"> 
+                    <div class="list_done">已通過認證</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-th="No." class="course_number">3</td>
+                  <td data-th="演講">
+                      <a class="list_course_title" href=" " >[環境教育]蝴蝶效應？愛滋病，登革熱及氣候變遷</a>
+                  </td>                    
+                  <td data-th="講者" class="list_text_middle">
+                      <a class="list_text_middle list_speaker" href=" ">陳厚全</a>
+                  </td>
+                  <td data-th="演講日期" class="list_text_middle">2017/08/07</td>
+                  <td data-th="時間" class="list_text_middle">01:35:26</td>
+                  <td data-th="研習時數" class="list_text_middle">1</td>
+                  <td data-th="學習率" class="list_text_middle">56%</td>
+                  <td data-th="認證方式" class="list_text_middle"> 
+                    <div class="list_done">已通過認證</div>
+                  </td>
+                </tr>
+              </tbody>
+          </table>
+          </div>
+        </div>
+        <!-- 換頁 -->
+        <div class="row">
+          <div class="col-md-12">
+            <div class="nav page">
+              <ul class="pagination page">
+                <li><a herf="#"><span aria-hidden="true">«</span><span class="sr-only">Previous</span></a></li>
+                <li><a href="#">1</a></li>
+                <li><a href="#">2</a></li>
+                <li><a href="#">3</a></li>
+                <li><a href="#">4</a></li>
+                <li><a href="#">5</a></li>
+                <li><a herf="#"><span aria-hidden="true">»</span><span class="sr-only">Next</span></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>    
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="/Scripts/AssetsBS3/ie10-viewport-bug-workaround.js"></script>
+    <script src="/Scripts/AssetsBS3/ie-emulation-modes-warning.js"></script>
+    <script src="js/gotop.js"></script>
+  </body>
+  <footer>
+    <div class="container">
+        <div class="col-md-12">
+          <div class="contact_title">
+            <img class="color_white" src="img/icon_envelope.svg">
+            <span>連絡我們</span>
+          </div>
+          <div class="contact_text">有任何問題，請聯絡我們系統工程師-杜先生：matt@narlabs.org.tw
+            <br>請提供姓名、教師個人帳號、服務學校、所看演講名稱，若能附上畫面截圖可幫助了解問題發生原因。
+          </div>       
+        </div>
+        <hr>
+        <div class="col-md-4 col-xs-12" style="float: right;">
+          <ul class="footer_web">
+            <li class="footer_web_title">追蹤科技大觀園</li>
+            <li class="footer_web_icon">
+              <a target="_blank" href="https://scitechvista.nat.gov.tw/index.aspx">
+                <img src="img/icon_scitech.svg">
+              </a>
+            </li>
+            <li class="footer_web_icon">
+              <a target="_blank" href="https://www.facebook.com/scitechvista/">
+              <img src="img/icon_fb.svg">
+              </a>
+            </li>
+            <li class="footer_web_icon">
+              <a target="_blank" href="https://www.youtube.com/user/scicircus">
+              <img src="img/icon_youtube.svg">
+              </a>
+            </li>              
+          </ul>
+        </div>
+        <div class="col-md-8 col-xs-12" style="float: left;">
+          <div class="copyright">©科技大觀園-教師研習園地&nbsp;All&nbsp;rights&nbsp;reserved</div>
+        </div>       
+    </div>
+  </footer>
+</html>

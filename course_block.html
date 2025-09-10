@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html>
+  <head> 
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="/Content/AssetsBS3/img/favicon.ico">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/default.css" rel="stylesheet">
+    <link href="css/course_block.css" rel="stylesheet">
+    <title>教師研習園地-課程選擇</title>
+  </head>
+  <body>
+    <div id="gotop">^</div>
+    <div class="modal fade" id="myModal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h4 class="modal-title" id="myModalLabel">提醒</h4>
+          </div>
+          <div class="modal-body"> 學習率需達到75%才可進行認證</div>
+          <div class="modal-footer">
+            <button class="btn btn-default" type="button" data-dismiss="modal">關閉</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <nav class="navbar navbar-default navbar-top">
+      <div class="container">
+        <div class="navbar-header">
+          <button class="navbar-toggle collapsed" type="button" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="icon-bar"></span><span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+        <a class="navbar-brand " href="index.html">科技大觀園 教師研習園地</a>
+        </div>
+        <div class="navbar-collapse collapse" id="navbar" aria-expanded="false">
+          <ul class="nav navbar-nav navbar-right">
+            <li>
+              <a href="course_block.html">
+                <div class="glyphicon glyphicon-book"></div>
+                <span>選擇課程</span>
+              </a>
+            </li>       
+            <li class="dropdown">
+              <a class="dropdown-toggle" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                <span class="glyphicon glyphicon-pencil"></span>
+                <span>進行測驗</span>
+                <span class="glyphicon glyphicon-chevron-down"></span>
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="dropdownMenu1">
+                <li><a href="doing_test.html">已達學習率</a></li>
+                <li><a href="notyet_test.html">未達學習率</a></li>
+              </ul>
+            </li>
+            <li>
+              <a href="learn_recording.html">
+                <div class="glyphicon glyphicon-user"></div>
+                <span>學習紀錄</span>
+              </a>
+            </li>
+            <li>
+              <a href="#"> 
+                <div class="glyphicon glyphicon-log-out"></div>
+                <span>登出</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <header>
+      <div class="container">
+        <div class="banner_border">
+          <img class="banner_img hidden-xs" src="img/banner_course.svg">
+          <img class="banner_img visible-xs" src="img/banner_course_xs.svg">
+        </div>        
+      </div>
+    </header>
+    <section id="course">
+      <div class="container">
+        <!-- 搜尋+分類+排序 -->
+        <div class="row">
+          <div class="col-md-4">
+            <div class="input-group ">
+            <input class="form-control" placeholder="輸入想要搜尋的課程" type="text">
+            <span class="input-group-btn">
+              <button class="btn glyphicon glyphicon-search" type="button"></button>
+              </span>
+            </div>
+          </div>         
+          <div class="col-md-8 col-xs-12 class_dropdown">
+            <div class="class_dropdown">
+              <botton id="dropdown_menu_classification" class="btn btn-default dropdown-toggle" href="#" data-toggle="dropdown" role="button" aria-expanded="ture">課程分類<span class="glyphicon glyphicon-chevron-down"></span></botton>
+              <ul class="dropdown-menu dropdown_menu_classification " aria-labelledby="dropdown_menu_classification">
+                <li><a href="#">所有主題</a></li>
+                <li><a href="#">自然科學</a></li>
+                <li><a href="#">人文社會</a></li>
+                <li><a href="#">藝術文化</a></li>
+                <li><a href="#">商業經濟</a></li>
+                <li><a href="#">教育學習</a></li>
+                <li><a href="#">生活娛樂</a></li>
+                <li><a href="#">環境教育</a></li>
+              </ul>
+            </div>
+            <div class="class_dropdown" style="float: right;">
+              <botton id="dropdown_menu_sort" class="sort btn btn-default dropdown-toggle" href="#" data-toggle="dropdown" role="button" aria-expanded="ture">排序<span class="glyphicon glyphicon-chevron-down"></span></botton>
+              <ul class="dropdown-menu-right dropdown-menu" aria-labelledby="dropdown_menu_sort">
+                <li><a href="#">時間長度 (長到短)</a></li>
+                <li><a href="#">時間長度 (短到長)</a></li>
+                <li><a href="#">演講日期 (新到舊)</a></li>
+                <li><a href="#">演講日期 (舊到新)</a></li>
+                <li><a href="#">觀看次數 (多到少)</a></li>
+                <li><a href="#">觀看次數 (少到多)</a></li>
+              </ul>              
+              <botton class="btn course_display glyphicon glyphicon-th-list visible-lg visible-md" onclick="location.href='course_list.html'"></botton>
+              <botton class="btn course_display glyphicon glyphicon-th visible-lg visible-md" onclick="location.href='course_block.html'"></botton>
+            </div>
+          </div>          
+        </div>
+      </div>
+    </section>
+    <section class="section_class"> 
+      <div class="container">
+        <!-- 課程 -->
+        <div class="row">
+          <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 class_setting">
+            <div class="classborder">
+              <div class="contain_setting">
+                <div class="classpic">
+                  <div class="time">01:59:23</div>
+                    <img class="img-resonsive" src="http://i.imgur.com/uDo2c6T.jpg" alt="" onclick="location.href='video.html'">
+                </div>
+                <a class="speaker"> 國立臺灣大學物理學系及梁次震宇宙學中心 陳丕燊 講座教授兼中心主任</a>
+                <a href="video.html" class="c-title">超過16個字吉娃斯愛科學123斯愛科學123斯愛科學123斯愛科學123</a>
+                <h6 class="date">演講日期：2016/09/03</h6>
+                <p class="c-contain">超過16個字《吉娃斯愛科學》動畫全長130分鐘。透過主角吉娃斯為實現擔任部落領袖，所歷經的奮..2222erwwer22222222dfasdfasdfdsfasdfdas2222222222dfasdfdsfsdfsafaggxcdfasdsdfsfdfasdfasdfdsfasdfdas2222222222dfasdfdsfsdfsafaggxcdfasdsdfsfdfasdfasdfdsfasdfdas2222222222dfasdfdsfsdfsafaggxcdfasdsdfsfdfasdfasdfdsfasdfdas2222222222dfasdfdsfsdfsafaggxcdfasdsdfsfdfasdfasdfdsfasdfdas2222222222dfasdfdsfsdfsafaggxcdfasdsdfsf</p>
+              </div><span class="load">學習率：59%</span><span class="done">已通過認證</span>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 class_setting">
+            <div class="classborder">
+              <div class="contain_setting">
+                <div class="classpic">
+                  <div class="time">01:59:23</div>
+                  <img class="img-resonsive" src="http://img.chinatimes.com/newsphoto/2016-07-29/656/20160729005934.jpg" alt="" onclick="location.href='video.html'">
+                </div>
+                <a class="speaker">清華大學師資培育華大學師資培育華大學師資培育中心 傅麗玉 教授</a>
+                <a class="c-title">剛好16個字吉娃斯愛科學動畫影片</a>
+                <h6 class="date">演講日期：2016/09/03</h6>
+                <p class="c-contain">《吉娃斯愛科學》動畫全長130分鐘。透過主角吉娃斯為呈現原民傳統智慧與科學知識之同時，還具備高度趣味與動畫</p>
+              </div><span class="load">學習率：59%</span><span class="comment" data-toggle="modal" data-target="#myModal">心得</span>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 class_setting">
+            <div class="classborder">
+              <div class="contain_setting">
+                <div class="classpic">
+                  <div class="time">01:59:23</div>
+                    <img class="img-resonsive" src="http://eip.ymsnp.gov.tw/UD/News_upload/%E5%BE%9E%E4%B8%83%E6%98%9F%E5%B1%B1%E7%9C%BA%E6%9C%9B%E5%A4%A7%E8%87%BA%E5%8C%97%E5%9C%B0%E5%8D%80.jpg" alt="" onclick="location.href='video.html'">
+                </div>
+                <a class="speaker">清華大學師資培育中心 傅麗玉 教授</a>
+                <a class="c-title">吉娃斯</a>
+                <h6 class="date">演講日期：2016/09/03</h6>
+                <p class="c-contain">《吉娃斯愛科學》動畫全長130分鐘。透過主角吉娃斯為實現擔任部落領袖，所歷經的奮鬥歷程，呈現原民傳統智慧與科學知識之同時，還具備高度趣味與動畫所歷經的奮鬥歷程，呈現原民傳統智慧與科學知識之同時，還具備高度趣味與動畫所歷經的奮鬥歷程，呈現原民傳統智慧與科學知識之同時，還具備高度趣味與動畫所歷經的奮鬥歷程，呈現原民傳統智慧與科學知識之同時，還具備高度趣味與動畫所歷經的奮鬥歷程，呈現原民傳統智慧與科學知識之同時，還具備高度趣味與動畫</p>
+              </div><span class="load">學習率：59%</span><span class="test" data-toggle="modal" data-target="#myModal">考試</span><span class="comment" data-toggle="modal" data-target="#myModal">心得</span>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 class_setting">
+            <div class="classborder">
+              <div class="contain_setting">
+                <div class="classpic">
+                  <div class="time">01:59:23</div>
+                    <img class="img-resonsive" src="https://cdn.stocksnap.io/img-thumbs/280h/YPLUJJWE4C.jpg" alt="" onclick="location.href='video.html'">
+                </div>
+                <a class="speaker">清華大學師資培育中心 傅麗玉 教授</a>
+                <a class="c-title">吉娃斯愛科學動畫影片的研發歷程</a>
+                <h6 class="date">演講日期：2016/09/03</h6>
+                <p class="c-contain">《吉娃斯愛科學》動畫全長130分鐘。透過主角吉娃斯為實現擔任部落領袖，所歷經的奮鬥歷程，呈現原民傳統智慧與科學知識之同時，還具備高度趣味與動畫所歷經的奮鬥歷程，呈現原民傳統智慧與科學知識之同時，還具備高度趣味與動畫所歷經的奮鬥歷程，呈現原民傳統智慧與科學知識之同時，還具備高度趣味與動畫所歷經的奮鬥歷程，呈現原民傳統智慧與科學知識之同時，還具備高度趣味與動畫所歷經的奮鬥歷程，呈現原民傳統智慧與科學知識之同時，還具備高度趣味與動畫</p>
+              </div><span class="load">學習率：59%</span><span class="test" data-toggle="modal" data-target="#myModal">考試</span><span class="comment" data-toggle="modal" data-target="#myModal">心得</span>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 class_setting">
+            <div class="classborder">
+              <div class="contain_setting">
+                <div class="classpic">
+                  <div class="time">01:59:23</div>
+                    <img class="img-resonsive" src="http://i.imgur.com/uDo2c6T.jpg" alt="" onclick="location.href='video.html'">
+                </div>
+                <a class="speaker">清華大學師資培育中心 傅麗玉 教授</a>
+                <a class="c-title">吉娃斯愛科學動畫影片的研發歷程</a>
+                <h6 class="date">演講日期：2016/09/03</h6>
+                <p class="c-contain">《吉娃斯愛科學》動畫全長130分鐘。透過主角吉娃斯為實現擔任部落領袖，所歷經的奮鬥歷程，呈現原民傳統智慧與科學知識之同時，還具備高度趣味與動畫所歷經的奮鬥歷程，呈現原民傳統智慧與科學知識之同時，還具備高度趣味與動畫所歷經的奮鬥歷程，呈現原民傳統智慧與科學知識之同時，還具備高度趣味與動畫所歷經的奮鬥歷程，呈現原民傳統智慧與科學知識之同時，還具備高度趣味與動畫所歷經的奮鬥歷程，呈現原民傳統智慧與科學知識之同時，還具備高度趣味與動畫</p>
+              </div><span class="load">學習率：59%</span><span class="test" data-toggle="modal" data-target="#myModal">考試</span><span class="comment" data-toggle="modal" data-target="#myModal">心得</span>
+            </div>
+          </div>
+        </div>
+        <!-- 換頁 -->
+        <div class="row">
+          <div class="col-md-12">
+            <div class="nav page">
+              <ul class="pagination page">
+                <li><a herf="#"><span aria-hidden="true">«</span><span class="sr-only">Previous</span></a></li>
+                <li><a href="#">1</a></li>
+                <li><a href="#">2</a></li>
+                <li><a href="#">3</a></li>
+                <li><a href="#">4</a></li>
+                <li><a href="#">5</a></li>
+                <li><a herf="#"><span aria-hidden="true">»</span><span class="sr-only">Next</span></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>    
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="/Scripts/AssetsBS3/ie10-viewport-bug-workaround.js"></script>
+    <script src="/Scripts/AssetsBS3/ie-emulation-modes-warning.js"></script>
+    <script src="js/gotop.js"></script>
+    <script src="js/course_block.js"></script>
+  </body>
+  <footer>
+    <div class="container">
+        <div class="col-md-12">
+          <div class="contact_title">
+            <img class="color_white" src="img/icon_envelope.svg">
+            <span>連絡我們</span>
+          </div>
+          <div class="contact_text">有任何問題，請聯絡我們系統工程師-杜先生：matt@narlabs.org.tw
+            <br>請提供姓名、教師個人帳號、服務學校、所看演講名稱，若能附上畫面截圖可幫助了解問題發生原因。
+          </div>
+          <div class="footer_hr"></div>          
+        </div>
+        <div class="col-md-4 col-xs-12" style="float: right;">
+          <ul class="footer_web">
+            <li class="footer_web_title">追蹤科技大觀園</li>
+            <li class="footer_web_icon">
+              <a target="_blank" href="https://scitechvista.nat.gov.tw/index.aspx">
+                <img src="img/icon_scitech.svg">
+              </a>
+            </li>
+            <li class="footer_web_icon">
+              <a target="_blank" href="https://www.facebook.com/scitechvista/">
+              <img src="img/icon_fb.svg">
+              </a>
+            </li>
+            <li class="footer_web_icon">
+              <a target="_blank" href="https://www.youtube.com/user/scicircus">
+              <img src="img/icon_youtube.svg">
+              </a>
+            </li>              
+          </ul>
+        </div>
+        <div class="col-md-8 col-xs-12" style="float: left;">
+          <div class="copyright">©科技大觀園-教師研習園地&nbsp;All&nbsp;rights&nbsp;reserved</div>
+        </div>       
+    </div>
+  </footer>
+</html>

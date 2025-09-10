@@ -1,0 +1,328 @@
+@charset "UTF-8";
+* {
+  font-family: 微軟正黑體;
+  position: relative;
+  -webkit-box-sizing: border-box !important;
+     -moz-box-sizing: border-box !important;
+          box-sizing: border-box !important;
+}
+html{
+  min-height: 100%;
+}
+footer{
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+}
+body{
+  min-height: 100vh;
+}
+#forfootermin{
+  min-height: 100%;
+}
+
+footer{
+  position: relative;
+  margin-top: 90px;
+}
+.profile_search{
+  float: right;
+  width: 30%;
+}
+.profile_title{
+  float: left;
+  font-size: 24px;
+  padding-top: 5px;
+  font-weight: bold;
+}
+.profile_course_block{
+  display: inline-block;
+  margin-bottom: 10px;
+}
+.learn_recording_block{
+    background-color: white;
+    padding: 15px 22px;
+    margin-top: 5px;
+    box-shadow: 0px 3px 5px #999;
+}
+
+.img_circle {
+  left: auto;
+  right: auto;
+  position: relative;
+  width: 180px;
+  height: 180px;
+  border-radius: 100%;
+  overflow: hidden;
+  display: inline-block;
+  object-fit: cover;
+  margin-top: 30px;
+}
+
+.person_img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.person_name {
+  font-weight: bold;
+  font-size: 34px;
+  margin-top: 18px;
+  letter-spacing: 7px;
+  color: #364f68;
+}
+
+.edit_person {
+  font-size: 14px;
+  text-align: center;
+  margin: 10px 70px -20px;
+  padding: 10px 0px;
+  border: solid 0.5px rgba(57,115,186,0.45);
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: white;
+  color: #3973ba;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.14);
+}
+.edit_person:hover {
+  background-color: #EDF6FC;
+}
+
+#edit_profile .container{
+  padding: 50px 10px;
+  height: 200%;
+}
+.tab-content{
+  background-color: white;
+}
+
+.tab-content>.active{
+  padding: 20px 15px;
+  border: solid #e4e4e4 ;
+  border-width: 0px 1px 1px 1px;
+}
+
+table{
+  border: solid 1px #e4e4e4;
+}
+
+
+
+
+
+@media (max-width: 768px) {
+  header.profile_jumbotron {
+  color: white;
+  font-weight: bold;
+  margin: 0;
+/*  height: 5%;*/
+  }
+
+  header.profile_jumbotron .container {
+  padding-top: 70px;
+  text-align: center;
+  }
+  table {
+    border: 0;
+  }
+  table thead {
+    display: none;
+  }
+  table tr {
+    margin-bottom: 10px;
+    display: block;
+  }
+  table td {
+    display: block;
+  }
+  table td:before {
+    content: attr(data-th);
+    float: left;
+    color: #222;
+    width: 35%;
+    height: 21px;
+    text-align: left;
+  }
+  .list_course_title{
+    margin: 0px; 
+  }
+  .text-middle{
+    text-align: left;
+  }
+  .section_class{
+    padding: 0;
+  }
+  .course_number{
+    border-top: 5px solid #3973ba !important;
+  }
+  .nav>li>a{
+    padding: 9px 6px !important;
+  }
+  .nav-tabs>li>a{
+    margin: 0 !important;
+  }
+}
+
+.edit_profile_left{
+  text-align: center;
+  position: relative;
+  height: 100%;
+  background-color: white;
+  border-bottom: solid 8px rgb(54, 79, 104);
+  padding: 35px 0px;
+  top: auto;
+  bottom: auto;
+  box-shadow: 0px 3px 5px #999;
+
+}
+
+.img_upload_btn{
+  width: 50px;
+  height: 50px;
+  border-radius: 100%;
+  overflow: hidden;
+  position: absolute;
+  left: calc(50% + 40px);
+  top: 45%;
+  box-shadow: 0px 3px 5px #999;
+  cursor: pointer;
+}
+
+.img_upload_btn:hover{
+  filter: brightness(0.8);
+}
+
+.img_upload_icon{
+  width: 100%;
+  height: auto;
+}
+.img_circle_edit {
+  left: auto;
+  right: auto;
+  position: relative;
+  width: 180px;
+  height: 180px;
+  border-radius: 100%;
+  overflow: hidden;
+  display: inline-block;
+  object-fit: cover;
+  vertical-align: middle;
+}
+.profile_course_data{
+  display: inline-block;
+  padding: 20px 20px;
+}
+.profile_course_data_title{
+  color: #999;
+}
+.profile_course_data_number{
+  display: inline-block;
+  font-size: 24px;
+  color: #3973ba;
+  font-weight: bold;
+}
+.profile_course_data_block{
+  display: inline-block;
+}
+
+.form_group{
+  vertical-align: middle;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.profile_label_text {
+  color: #465159;
+  letter-spacing: 2px;
+  font-size: 18px;
+ }
+
+ .profile_btn{
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 15px;
+  padding: 8px 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: solid 0.5px rgba(57,115,186,0.45);
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: white;
+  color: #3973ba;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.14);
+}
+.profile_btn:hover{
+  background-color: #eaf6fb;
+}
+.edit_profile_data{
+  background-color: white;
+  box-shadow: 0px 3px 5px #999;
+}
+.insert_profile{
+  padding: 15px 0px;
+}
+.profile_intro_text{
+  text-align: center;
+  padding-top: 20px; 
+}
+.learn_recording_page{
+  text-align: center;
+}
+.list_test, .list_comment{
+  margin-top: 5px;
+}
+hr{
+  margin-bottom: 15px !important;
+}
+.form-group{
+  word-wrap: break-word;
+  word-break: break-all;
+}
+/*響應式斷點*/
+/*中大螢幕<1200px*/
+@media (min-width: 992px) and (max-width: 1200px){
+  .profile_course_data{
+    padding: 20px 10px;
+  }
+  .edit_person{
+    margin: 10px 50px -20px;
+  }
+  .img_circle_edit{
+    height: 150px;
+    width: 150px;
+  }
+}
+/*中螢幕<992px*/
+@media (min-width: 768px) and (max-width: 992px) { 
+  .edit_profile_left{
+    margin: 10px;
+  }  
+  .profile_search,.profile_title {
+    width: 100%;
+  }
+}
+/*小中螢幕<768px*/
+@media (max-width: 767px) {
+  .edit_profile_left{
+    margin: 10px;
+  }
+  .profile_search,.profile_title{
+    width: 100%;
+  }
+  .tab-content>.active{
+  padding: 0px;
+  }
+  .list-inline>li{
+  }
+  .nav-tabs>li>a{
+    margin: 0 !important;
+    font-size: 12px;
+  }
+  #edit_profile .container{
+    padding: 0;
+  }
+  .edit_profile_data{
+  margin: 0px 25px;
+  }
+}

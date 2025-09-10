@@ -1,0 +1,274 @@
+
+nav.navbar.navbar-default.navbar-top{
+  background-color: white;
+  color: #3973ba !important;
+  border-color: #e7e7e7;
+  border-radius: 0;
+}
+nav.navbar.navbar-default.navbar-top a{
+  color: #3973ba !important;
+}
+
+
+nav.navbar {
+  transition: 0.5s;
+}
+
+nav.navbar {
+  transition: 0.5s;
+  padding: 5px 0px;
+  font-size: 16px;
+}
+nav.navbar.navbar-default.navbar-fixed-top.navbar-top {
+  /*background-color: white;*/
+  color: #666;
+  background-color: transparent;
+}
+
+nav.navbar.navbar-default.navbar-fixed-top.navbar-top a {
+  color: #666;
+  transition: 0.5s;
+  font-size: 16px;
+}
+
+nav.navbar.navbar-default{
+  color: #666;
+}
+
+ul.nav.navbar-right li.dropdown ul.dropdown-menu li a {
+  color: #777;
+}
+
+nav.navbar.navbar-default.navbar-fixed-top.navbar-top a:hover {
+  color: #777!important;
+}
+
+nav.dropdown-toggle{
+  color: 666;
+}
+
+
+
+
+
+
+
+.video_set {
+  display: block;
+  padding: 0px 20% 20px;
+  box-shadow: 0px 3px 5px rgba(173, 173, 173, 0.5);
+}
+
+.video_load {
+  display: inline-block;
+/*  text-align: right;*/
+  vertical-align: middle;
+  margin: 20px 0px;
+  float: right;
+}
+
+.learn_percent{
+  display: inline-block;
+  font-size: 25px;
+  color: #364F68;
+  font-weight: bold;
+  text-align: center;
+  vertical-align: middle;
+
+
+}
+
+.video_test, .video_comment {
+  display: inline-block;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  background-color: #4982b3;
+  border-radius: 3px;
+  border-bottom: solid 3px #4d7596;
+  text-align: center;
+  cursor: pointer;
+  padding: 2px 15px;
+  margin-left: 10px;
+  text-align: center;
+}
+.video_test:hover, .video_comment:hover {
+  background-color: #2f628c;
+}
+
+.video_untest{
+  display: inline-block;
+  font-size: 16px;
+  font-weight: bold;
+  color: #e6e6e6;
+  background-color: #ababab;
+  border-radius: 3px;
+  border-bottom: solid 3px #ababab;
+  text-align: center;
+  padding: 2px 15px;
+  margin-left: 10px;
+  text-align: center;
+  user-select: none;
+}
+.video_done {
+  display: inline-block;
+  color: #2F628C;
+  padding-left: 5px;
+  font-size: 25px;
+  user-select: none;
+  vertical-align: middle;
+}
+.video_c-title {
+  color: #3973BA;
+  font-weight: bold;
+  margin: 5px;
+  padding: 2px;
+  font-size: 25px;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+.video_c-title:hover {
+  text-decoration: underline;
+}
+
+.video_speaker, .video_date {
+  padding: 0px;
+  margin: 5px;
+  color: #666;
+  padding: 2px;
+  font-size: 16px;
+}
+.video_speaker {
+  cursor: pointer;
+}
+.video_speaker:hover {
+  text-decoration: underline;
+}
+.video_c_contain {
+  padding: 0px 7px;
+  color: #383838;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.video-con {
+  padding: 15px;
+  background-color: white;
+  box-shadow: 0px 0px 5px #ADADAD;
+  clear: both;
+}
+.video-conment {
+  padding-left: 2px;
+  padding-right: 2px;
+  padding-top: 2px;
+  background-color: #f2f2f2;
+}
+.media_set {
+  background-color: white;
+  border-radius: 5px;
+  box-shadow: 0px 1px 8px #ADADAD;
+  margin-bottom: 10px;
+  padding: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.user_name {
+  color: #466C95;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.user_com {
+  font-size: 18px;
+  line-height: 1.5em;
+}
+.choice-t {
+  font-size: 25px;
+  color: #364F68;
+  padding-left: 15px;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+.com_pad {
+  padding: 55px 0px;
+}
+.form-control {
+  margin-right: 10px;
+}
+.sent {
+  float: right;
+  font-size: 14px;
+  margin-top: 10px;
+  text-align: center;
+  padding: 8px 24px;
+  border: solid 0.5px rgba(57,115,186,0.45);
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: white;
+  color: #3973ba;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.14);
+
+}
+.sent:hover {
+  background-color: #edf6fc;
+}
+
+.media-body{
+  width: 100%;
+}
+
+.row_reset{
+
+  margin-right: 0px;
+  margin-left: 0px;
+}
+
+.conment_img{
+  height: 45px;
+  margin-right: 2px;
+  vertical-align: bottom;
+}
+.user_picture{
+  width: 64px;
+  height: 64px;
+  border-radius: 100px;
+  overflow: hidden;  
+  object-fit: cover;
+}
+
+/*響應式斷點*/
+/*小中螢幕<768px*/
+@media (max-width: 767px) {
+  .learn_percent{
+    font-size: 20px;
+  }
+  .video_speaker, .video_date{
+    font-size: 12px;
+  }
+  .video_c_contain{
+    font-size: 15px;
+    line-height: 1.8em;
+  }
+  .video_c-title{
+    font-size: 20px;
+    word-break: break-all;
+  }
+  .user_picture{
+    width: 32px;
+    height: 32px;
+    border-radius: 100px;
+    overflow: hidden;
+  }
+  .video_set{
+    box-shadow: none;
+    padding: 0px 5% 0px;
+  }
+  .user_name{
+    font-size: 14px;
+  }
+  .user_com{
+    font-size: 13px;
+    line-height: 1.5em;
+  }
+
+}

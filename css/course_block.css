@@ -1,0 +1,371 @@
+@charset "UTF-8";
+* {
+  font-family: 微軟正黑體;
+  position: relative;
+  -webkit-box-sizing: border-box;
+     -moz-box-sizing: border-box;
+          box-sizing: border-box;
+}
+nav.navbar.navbar-default.navbar-top{
+  background-color: white;
+  color: #3973ba !important;
+  border-color: #e7e7e7;
+  border-radius: 0;
+}
+nav.navbar.navbar-default.navbar-top a{
+  color: #3973ba !important;
+}
+body{
+  background-color: #F7F7F7 !important;
+}
+
+header.class_jumbotron .container {
+  padding: 70px 0px;
+  text-align: center;
+}
+
+
+header.class_list_jumbotron .container {
+  padding: 70px 0px;
+  text-align: center;
+}
+
+header.class_list_jumbotron {
+
+}
+section#course .container{
+  padding-top: 45px;
+  background-color: #F7F7F7;
+}
+.scilogo{
+  opacity: 0.7;
+  width: 15%;
+}
+
+.input-group-btn button{
+  background-color: #3973BA;
+} 
+.glyphicon {
+  top: 0px;
+}
+
+.sort {
+  float: right;
+}
+.dropdown_menu_classification{
+  min-width: 107px !important;
+  left: auto !important;
+  text-align: center;
+}
+.class_dropdown{
+  display: inline-block;
+}
+
+
+/*舊*/
+#gotop {
+  display: none;
+  position: fixed;
+  right: 40px;
+  bottom: 60px;
+  padding: 7px 15px;
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  font-size: 20px;
+  opacity: 0.5;
+  z-index: 2000;
+  border-radius: 5px;
+  right: 15px;
+  bottom: 30px;
+}
+#gotop:hover {
+  background-color: #444;
+}
+
+.form-control {
+  display: inline-block;
+}
+
+.btn_ser {
+  background-color: #999;
+  top: 0px;
+}
+
+.glyphicon-search {
+  color: white;
+}
+.glyphicon-search:hover {
+  color: white;
+}
+.dropdown-menu>li>a:hover, .dropdown-menu>li>a:focus{
+  background-color: #EAF6FB;
+}
+.course_display {
+  float: right;
+  transform: scale(1.8);
+  margin-right: 15px;
+}
+.course_display:hover {
+  color: #3973BA;
+}
+
+.section_nav {
+  background-color: #2f628c;
+  padding-top: 50px;
+  position: fixed;
+  top: 0;
+  z-index: 10;
+  width: 100%;
+  display: inline-block;
+}
+
+
+.li_setting {
+  margin-right: 8px;
+  margin-left: 8px;
+  vertical-align: center;
+  cursor: pointer;
+  transition-duration: 0.3s;
+  border-bottom: solid 4px #2f628c;
+  padding-bottom: 3px;
+  display: inline-block;
+}
+.li_setting:hover {
+  border-bottom: solid 4px #234b71;
+}
+
+.section_class {
+  padding: 30px;
+  padding-top: 25px;
+  margin-top: 40px;
+  padding: 10px;
+}
+
+.choice-t {
+  font-size: 24px;
+  border-left: 5px solid #234b71;
+  padding-left: 3px;
+  margin-bottom: 25px;
+  font-weight: bold;
+  color: #383838;
+}
+
+.test, .comment {
+  float: right;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  background-color: #4982b3;
+  border-radius: 3px;
+  border-bottom: solid 3px #4d7596;
+  text-align: center;
+  margin-left: 5px;
+  margin-right: 5px;
+  margin-top: 12px;
+  cursor: pointer;
+  padding: 2px 15px;
+
+}
+.test:hover, .comment:hover {
+  background-color: #2f628c;
+}
+.untest{
+  float: right;
+  font-size: 16px;
+  font-weight: bold;
+  color: #e6e6e6;
+  background-color: #ababab;
+  border-radius: 3px;
+  border-bottom: solid 3px #ababab;
+  text-align: center;
+  margin-left: 5px;
+  margin-right: 5px;
+  margin-top: 12px;
+  padding: 2px 15px;
+  user-select: none;
+}
+
+.done {
+  float: right;
+  color: #2F628C;
+  border-radius: 3px;
+  text-align: center;
+  margin-left: 5px;
+  margin-right: 5px;
+  margin-top: 15px;
+  padding: 2px 15px;
+  font-size: 16px;
+  cursor: default;
+  user-select: none;
+}
+
+.time {
+  background-color: #333;
+  color: white;
+  display: inline;
+  padding: 2px 7px;
+  z-index: 8;
+  opacity: 0.8;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+
+.load {
+  color: #364F68;
+  font-weight: bold;
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+.col-md-3 {
+  margin: 0px;
+  padding: 5px;
+}
+
+.class_setting {
+  margin: 0px;
+  padding: 10px;
+}
+
+.contain_setting {
+  background-color: white;
+  width: 100%;
+  padding-bottom: 8px;
+  height: 408.25px;
+}
+.classpic {
+  background: #ccc;
+  position: relative;
+  overflow: hidden;
+}
+.classpic img {
+  position: absolute;
+  background-size: cover;
+  max-width: 100%;
+  margin: auto;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+}
+
+.classpic:after {
+  padding-top: 56.25%;
+  content: "";
+  display: block;
+}
+
+.classborder {
+  margin: 25px 15px;
+  background-color: #f6f6f6;
+  padding-bottom: 15px;
+  border-radius: 5px;
+  box-shadow: 0px 5px 8px #ADADAD;
+}
+
+.c-title {
+  color: #3973BA;
+  font-weight: bold;
+  margin: 5px;
+  padding: 2px;
+  font-size: 20px;
+  cursor: pointer;
+  word-break: break-all;
+  display: block;
+}
+.c-title:hover {
+  text-decoration: underline;
+}
+
+.speaker, .date {
+  padding: 0px;
+  margin: 5px;
+  color: #666;
+  padding: 2px;
+  font-size: 12px;
+}
+
+.speaker {
+  cursor: pointer;
+  display: block;
+}
+.speaker:hover {
+  text-decoration: underline;
+}
+
+.img-resonsive {
+  cursor: pointer;
+}
+.img-resonsive:hover {
+  opacity: 0.75;
+}
+
+span {
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+.c-contain {
+  padding: 0px 7px;
+  color: #383838;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  font-size: 16px;
+  word-break: break-all;
+}
+
+span {
+  display: inline-block;
+}
+
+.page {
+  margin: 20px auto;
+  text-align: center;
+}
+.page a {
+  color: #234b71;
+}
+/*響應式斷點*/
+@media (max-width: 1200px) { 
+  .contain_setting{
+    height: 367.25px;
+  }
+}
+/*中螢幕<992px*/
+@media (min-width: 768px) and (max-width: 992px) { 
+  .class_dropdown{
+    padding-top: 10px; 
+    margin: 0px 5px 0px 0px;
+  }
+  .contain_setting{
+    height: 395.25px;
+  }
+}
+/*小中螢幕<768px*/
+@media (max-width: 767px) {
+  .contain_setting{
+    height: 100%;
+  }
+  .class_setting{
+    padding: 0px;
+  }
+  header.class_jumbotron .container{
+    padding: 0px 0px;
+    margin: 0px 18px 0px 0px;
+  }
+  .class_dropdown{
+    padding-top: 10px; 
+    margin: 0px 5px 0px 0px;
+  }
+  .section_class{
+    margin-top: 0px;
+  }
+  section#course .container{
+    padding-top: 0px;
+  }
+}

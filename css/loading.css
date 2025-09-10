@@ -1,0 +1,35 @@
+html{
+	background-color: rgba(58, 58, 58,0.7);
+	padding: 0px
+  margin: 0px
+}
+
+body{
+	width: 100%;
+	padding: 0px
+  margin: 0px
+}
+
+.bg{
+	width: 100%;
+	height: 100%;
+	/*right: auto;
+	top: auto;
+	left:auto;*/
+	margin: 0 auto;
+}
+
+.loading{
+	z-index: 1;
+  display: inline-block;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translateX(-50%) translateY(-100%);
+  text-align: center;
+  font-family: 微軟正黑體;
+  font-size: 22px;
+  font-weight: bold;
+  color:#1d3f72;
+  letter-spacing: 2px;
+}

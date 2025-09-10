@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+  <head> 
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="/Content/AssetsBS3/img/favicon.ico">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/default.css" rel="stylesheet">
+    <link href="css/video.css" rel="stylesheet">
+    <title>教師研習園地-觀看課程</title>
+  </head>
+  <body>
+    <div id="gotop">^</div>
+    <div class="modal fade" id="myModal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h4 class="modal-title" id="myModalLabel">提醒</h4>
+          </div>
+          <div class="modal-body"> 學習率需達到75%才可進行認證</div>
+          <div class="modal-footer">
+            <button class="btn btn-default" type="button" data-dismiss="modal">關閉</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <nav class="navbar navbar-default navbar-top">
+      <div class="container">
+        <div class="navbar-header">
+          <button class="navbar-toggle collapsed" type="button" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="icon-bar"></span><span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+        <a class="navbar-brand " href="index.html">科技大觀園 教師研習園地</a>
+        </div>
+        <div class="navbar-collapse collapse" id="navbar" aria-expanded="false">
+          <ul class="nav navbar-nav navbar-right">
+            <li>
+              <a href="course_block.html">
+                <div class="glyphicon glyphicon-book"></div>
+                <span>選擇課程</span>
+              </a>
+            </li>       
+            <li class="dropdown">
+              <a class="dropdown-toggle" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                <span class="glyphicon glyphicon-pencil"></span>
+                <span>進行測驗</span>
+                <span class="glyphicon glyphicon-chevron-down"></span>
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="dropdownMenu1">
+                <li><a href="doing_test.html">已達學習率</a></li>
+                <li><a href="notyet_test.html">未達學習率</a></li>
+              </ul>
+            </li>
+            <li>
+              <a href="learn_recording.html">
+                <div class="glyphicon glyphicon-user"></div>
+                <span>學習紀錄</span>
+              </a>
+            </li>
+            <li>
+              <a href="#"> 
+                <div class="glyphicon glyphicon-log-out"></div>
+                <span>登出</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <section>
+      <div class="container-fluid video_set">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="embed-responsive embed-responsive-16by9">
+              <iframe class="embed-responsive-item"src="https://www.youtube.com/embed/V5Pm4SCc1K4" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="video_load">
+              <div class="learn_percent">學習率：</div>
+              <div class="learn_percent">60%</div>
+              <div class="video_test" data-toggle="modal" data-target="#myModal">考試</div>
+              <div class="video_comment" data-toggle="modal" data-target="#myModal">心得</div>
+            </div>
+          <div class="col-lg-12 video-con">
+              <h5 class="video_speaker">清華大學師資培育中心 傅麗玉 教授</h5>
+              <h3 class="video_c-title">吉娃斯愛科學動畫影片的研發歷程</h3>
+              <h6 class="video_date">演講日期：2016/09/03</h6>
+              <p class="video_c_contain">《吉娃斯愛科學》動畫全長130分鐘。透過主角吉娃斯為實現擔任部落領袖，所歷經的奮鬥歷程，呈現原民傳統智慧與科學知識之同時，還具備高度趣味與動畫所歷經的奮鬥歷程，呈現原民傳統智發現至今大家都已經習以為常了😚，但是在發現的那個年代裡面究竟是什麼樣的因緣際會讓他們發現DNA的呢🤔?讓我們一起來看看當時發生的故事吧👨‍🔬!1</p>
+            </div>
+          </div>
+        </div>
+    </div>
+    <section>
+      <div class="container">
+        <div class="row com_pad">
+          <div class="col-lg-12 choice-t">
+            <div>
+              <img src="img/conment.svg" class="conment_img">
+              <span>心得留言</span>
+            </div>
+          </div>
+          <div class="col-lg-12 media">
+            <div class="media_set">
+              <div class="media-left">
+                  <img class="user_picture" src="https://openclipart.org/download/258241/Unknown-Smiley-Face.svg" height="64" width="64">
+              </div>
+              <div class="media-body">
+                <h5 class="user_name">使用者</h5>
+                <textarea class="form-control" rows="5"></textarea><span class="sent">送出</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-12 media">
+            <div class="media_set">
+              <div class="media-left"><img class="user_picture" src="https://cdn.stocksnap.io/img-thumbs/280h/0SDQSZQGHS.jpg" height="64" width="64"></div>
+              <div class="media-body">
+                <h5 class="user_name">王大明<span class="video_date">2017年12月25日</span></h5>
+                <p class="user_com">這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!!  </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-12 media">
+            <div class="media_set">
+              <div class="media-left"><img class="user_picture" src="https://cdn.stocksnap.io/img-thumbs/280h/DSN5GES7FM.jpg" height="64" width="64"></div>
+              <div class="media-body">
+                <h5 class="user_name">王大明<span class="video_date">2017年12月25日</span></h5>
+                <p class="user_com">這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!! 這個演講真的是棒透了!!!  </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="/Scripts/AssetsBS3/ie10-viewport-bug-workaround.js"></script>
+    <script src="/Scripts/AssetsBS3/ie-emulation-modes-warning.js"></script>
+    <script src="js/gotop.js"></script>
+  </body>
+  <footer>
+    <div class="container">
+        <div class="col-md-12">
+          <div class="contact_title">
+            <img class="color_white" src="img/icon_envelope.svg">
+            <span>連絡我們</span>
+          </div>
+          <div class="contact_text">有任何問題，請聯絡我們系統工程師-杜先生 matt@narlabs.org.tw<br>請提供姓名、教師個人帳號、服務學校、所看演講名稱，若能附上畫面截圖可幫助了解問題發生原因。
+          </div>          
+          <div class="footer_hr"></div>
+        </div>
+        <div class="col-md-4 col-xs-12" style="float: right;">
+          <ul class="footer_web">
+            <li class="footer_web_title">追蹤科技大觀園</li>
+            <li class="footer_web_icon">
+              <a target="_blank" href="https://scitechvista.nat.gov.tw/index.aspx">
+                <img src="img/icon_scitech.svg">
+              </a>
+            </li>
+            <li class="footer_web_icon">
+              <a target="_blank" href="https://www.facebook.com/scitechvista/">
+              <img src="img/icon_fb.svg">
+              </a>
+            </li>
+            <li class="footer_web_icon">
+              <a target="_blank" href="https://www.youtube.com/user/scicircus">
+              <img src="img/icon_youtube.svg">
+              </a>
+            </li>              
+          </ul>
+        </div>
+        <div class="col-md-8 col-xs-12" style="float: left;">
+          <div class="copyright">©科技大觀園-教師研習園地&nbsp;All&nbsp;rights&nbsp;reserved</div>
+        </div>       
+    </div>
+  </footer>
+</html>
